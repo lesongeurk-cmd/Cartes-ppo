@@ -9,7 +9,7 @@
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<style>@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/barlow-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url(fonts/barlow-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/barlow-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:italic;font-weight:600;font-display:swap;src:url(fonts/barlow-latin-600-italic.woff2) format('woff2')}@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(fonts/barlow-condensed-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(fonts/barlow-condensed-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:800;font-display:swap;src:url(fonts/barlow-condensed-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Black Ops One';font-style:normal;font-weight:400;font-display:swap;src:url(fonts/black-ops-one-latin-400-normal.woff2) format('woff2')}</style>
+<style>@font-face{font-family:'Barlow';font-style:normal;font-weight:400;font-display:swap;src:url(barlow-latin-400-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:500;font-display:swap;src:url(barlow-latin-500-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:600;font-display:swap;src:url(barlow-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:normal;font-weight:700;font-display:swap;src:url(barlow-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Barlow';font-style:italic;font-weight:600;font-display:swap;src:url(barlow-latin-600-italic.woff2) format('woff2')}@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:600;font-display:swap;src:url(barlow-condensed-latin-600-normal.woff2) format('woff2')}@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:700;font-display:swap;src:url(barlow-condensed-latin-700-normal.woff2) format('woff2')}@font-face{font-family:'Barlow Condensed';font-style:normal;font-weight:800;font-display:swap;src:url(barlow-condensed-latin-800-normal.woff2) format('woff2')}@font-face{font-family:'Black Ops One';font-style:normal;font-weight:400;font-display:swap;src:url(black-ops-one-latin-400-normal.woff2) format('woff2')}</style>
 <style>
 /* VOICE: séance collective militaire, énergique, lisible de loin
    IDEA: la table de jeu — un paquet face cachée par équipe, on retourne la carte
@@ -22,7 +22,7 @@
 *{box-sizing:border-box;min-width:0}
 html,body{margin:0;background:var(--bg);color:var(--ink)}
 body{font:16px/1.5 Barlow,system-ui,sans-serif;overflow-x:clip;-webkit-tap-highlight-color:transparent;min-height:100vh;
- background:radial-gradient(1200px 700px at 80% -10%,rgba(207,172,88,.16),transparent 60%),linear-gradient(rgba(10,13,9,.88),rgba(10,13,9,.94)),url(cards/camo.jpg) center/cover no-repeat fixed,#0a0d09}
+ background:radial-gradient(1200px 700px at 80% -10%,rgba(207,172,88,.16),transparent 60%),linear-gradient(rgba(10,13,9,.88),rgba(10,13,9,.94)),url(camo.jpg) center/cover no-repeat fixed,#0a0d09}
 button,input{font:inherit;color:inherit}
 button{cursor:pointer}
 h1,h2,h3{margin:0;line-height:1.02;text-wrap:balance}
@@ -171,7 +171,7 @@ input[type=text],input[type=number]{width:100%;min-height:50px;padding:10px 14px
 .tmid{display:grid;grid-template-columns:1fr 1fr;gap:12px;align-items:start}
 .deck{position:relative;padding:0;border:0;background:none;display:block;margin:4px 6px 6px 2px}
 .deck .cimg{position:relative;z-index:3;transition:transform .2s}
-.deck::before,.deck::after{content:'';position:absolute;inset:0;border-radius:9%;background:#1a1e16 url(cards/00_verso.jpg) center/cover;transform:translate(5px,5px) rotate(3deg);z-index:1;opacity:.7}
+.deck::before,.deck::after{content:'';position:absolute;inset:0;border-radius:9%;background:#1a1e16 url(00_verso.jpg) center/cover;transform:translate(5px,5px) rotate(3deg);z-index:1;opacity:.7}
 .deck::after{transform:translate(-4px,4px) rotate(-4deg);z-index:2}
 .deck:hover .cimg{transform:translateY(-4px) rotate(-1deg)}
 .deck .n{position:absolute;z-index:4;right:-8px;top:-8px;min-width:36px;height:36px;border-radius:99px;display:grid;place-items:center;background:var(--tc);color:#111;font:800 18px 'Barlow Condensed';box-shadow:0 4px 10px #0007}
@@ -646,7 +646,7 @@ h2.sec{font:400 28px 'Black Ops One';margin:30px 0 14px}
 
 /* ===== Écran géant ===== */
 body[data-screen=screen]{overflow:hidden}
-.sc{position:fixed;inset:0;display:flex;flex-direction:column;cursor:none;background:radial-gradient(1400px 800px at 70% 0%,rgba(207,172,88,.14),transparent 60%),linear-gradient(rgba(10,13,9,.86),rgba(10,13,9,.93)),url(cards/camo.jpg) center/cover no-repeat,#0a0d09}
+.sc{position:fixed;inset:0;display:flex;flex-direction:column;cursor:none;background:radial-gradient(1400px 800px at 70% 0%,rgba(207,172,88,.14),transparent 60%),linear-gradient(rgba(10,13,9,.86),rgba(10,13,9,.93)),url(camo.jpg) center/cover no-repeat,#0a0d09}
 .sc.wait{align-items:center;justify-content:center;text-align:center;gap:2.4vh;padding:5vw;cursor:default}
 .sc.wait .cimg{width:22vh}
 .sc.wait h1{font-size:clamp(40px,7vw,110px)}
@@ -3132,7 +3132,7 @@ const JCOPIES={plus:3,x2:3,give:1};
 const ALL_IDS=CARDS.flatMap(c=>Array(c.joker?JCOPIES[c.joker]:COPIES[c.reps]).fill(c.id));
 const DECK_N=ALL_IDS.length;
 const EXTRA=['00_verso','00_regle_du_jeu'];
-const SRC=id=>(window.ASSETS&&window.ASSETS['cards/'+(CARD[id]||EXTRA.includes(id)?id:'00_verso')+'.jpg'])||('cards/'+(CARD[id]||EXTRA.includes(id)?id:'00_verso')+'.jpg');
+const SRC=id=>(window.ASSETS&&window.ASSETS[''+(CARD[id]||EXTRA.includes(id)?id:'00_verso')+'.jpg'])||(''+(CARD[id]||EXTRA.includes(id)?id:'00_verso')+'.jpg');
 let NAMES={};
 const exName=ex=>(NAMES[ex]&&String(NAMES[ex]).trim())||(EX[ex]?EX[ex].name:'Exercice');
 function cardImg(id,cls='',names){
@@ -3142,8 +3142,8 @@ function cardImg(id,cls='',names){
 }
 const flipCard=(id,go,names)=>`<div class="flip"><div class="in ${go?'go':''}"><div class="fr">${cardImg(id,'',names)}</div><div class="bk">${cardImg('00_verso')}</div></div></div>`;
 const A=p=>(window.ASSETS&&window.ASSETS[p])||p;
-const VERSO=`<div class="cimg"><img src="${A('cards/00_verso.jpg')}" alt="Dos de carte" draggable="false"></div>`;
-const LOGO=`<span class="logo"><img src="${A('cards/logo.jpg')}" alt=""></span>`;
+const VERSO=`<div class="cimg"><img src="${A('00_verso.jpg')}" alt="Dos de carte" draggable="false"></div>`;
+const LOGO=`<span class="logo"><img src="${A('logo.jpg')}" alt=""></span>`;
 
 /* ---------- Commentaires ---------- */
 const QUIPS={
